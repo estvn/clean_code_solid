@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "677f27371a070b3c",
+    "type": "split",
+    "children": [
+      {
+        "id": "10af1297f6d8d64f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "356f285eb09fa75d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b8d922a32c4ac775",
+    "type": "split",
+    "children": [
+      {
+        "id": "9774bbad977ddfe5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d2eef276575eace",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "516a5c6e60aaa62e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d9c706458f16c49c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1c8952565c9bcda8",
+    "type": "split",
+    "children": [
+      {
+        "id": "ab4b6e4ac1da879b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fa727f63987ee792",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "DOCUMENTACION/001_INTRODUCCION/003_ESTRUCTURA_TRABAJO.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 003_ESTRUCTURA_TRABAJO"
+            }
+          },
+          {
+            "id": "3b55375f0647b774",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "DOCUMENTACION/001_INTRODUCCION/003_ESTRUCTURA_TRABAJO.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 003_ESTRUCTURA_TRABAJO"
+            }
+          },
+          {
+            "id": "32452b4d671e311e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c15fb3f2cd725d55",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "7b7ffc45c228eeb4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "DOCUMENTACION/001_INTRODUCCION/003_ESTRUCTURA_TRABAJO.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 003_ESTRUCTURA_TRABAJO"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "356f285eb09fa75d",
+  "lastOpenFiles": [
+    "DOCUMENTACION/005_SOLID/001_INTRO_SOLID.md",
+    "DOCUMENTACION/005_SOLID/020_SOLUCION_DIP.md",
+    "DOCUMENTACION/005_SOLID/019_INYECCION_DEPENDENCIAS_DIP.md",
+    "DOCUMENTACION/005_SOLID/018_VIOLACION_DIP.md",
+    "DOCUMENTACION/005_SOLID/017_DEPENDENCY_INVERSION_PRINCIPLE.md",
+    "DOCUMENTACION/005_SOLID/016_VIOLACION_ISP.md",
+    "DOCUMENTACION/005_SOLID/015_SOLUCION_ISP.md",
+    "DOCUMENTACION/005_SOLID/014_VIOLACION_ISP.md",
+    "DOCUMENTACION/005_SOLID/013_INTERFACE_SEGREGATION_PRINCIPLE.md",
+    "DOCUMENTACION/005_SOLID/012_SOLUCION_LSP.md",
+    "DOCUMENTACION/005_SOLID/011_EJERCICIO_VIOLACION_LSP_OCP.md",
+    "DOCUMENTACION/005_SOLID/010_LIVSKOV_SUBSTITUTION_PRINCIPLE.md",
+    "DOCUMENTACION/005_SOLID/009_DETECTAR_VIOLACIONES_OCP.md",
+    "DOCUMENTACION/005_SOLID/008_BENEFICIO_OCP_SRP.md",
+    "DOCUMENTACION/005_SOLID/007_EJERICICIO_OCP.md",
+    "DOCUMENTACION/005_SOLID/006_OPEN_CLOSE_PRINCIPLE.md",
+    "DOCUMENTACION/005_SOLID/005_DETECTAR_VIOLACIONES_SRP.md",
+    "DOCUMENTACION/005_SOLID/004_SRP_INYECCION_DEPENDENCIAS_COMPOSICION.md",
+    "DOCUMENTACION/005_SOLID/003_EJERCICIO_SRP.md",
+    "DOCUMENTACION/005_SOLID/002_SINGLE_RESPONSIBILITY_PRINCIPLE.md",
+    "DOCUMENTACION/005_SOLID",
+    "Presentaciones.pdf",
+    "solid_clean_code_project/src/data/local-database.json",
+    "solid_clean_code_project/src/data",
+    "solid_clean_code_project/src/solid/005-dependency-c.ts",
+    "solid_clean_code_project/src/solid/005-dependency-b.ts",
+    "solid_clean_code_project/src/solid/005-dependency-a.ts",
+    "solid_clean_code_project/src/solid/004-interface-segregation.ts",
+    "solid_clean_code_project/src/solid/004-segregation.ts",
+    "solid_clean_code_project/src/solid/003-liskov-b.ts",
+    "solid_clean_code_project/node_modules/has-symbols/README.md",
+    "solid_clean_code_project/node_modules/has-symbols/CHANGELOG.md",
+    "solid_clean_code_project/node_modules/math-intrinsics/README.md",
+    "solid_clean_code_project/node_modules/math-intrinsics/CHANGELOG.md",
+    "solid_clean_code_project/node_modules/https-proxy-agent/README.md",
+    "solid_clean_code_project/node_modules/get-proto/README.md",
+    "solid_clean_code_project/favicon.svg",
+    "solid_clean_code_project/clean-course-main/favicon.svg",
+    "clean-course-main/clean-course-main/favicon.svg"
+  ]
+}
